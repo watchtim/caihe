@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cardiovascular AI papers by country, 2018–2025</title>
+<meta name="description" content="Interactive map of which countries write cardiovascular AI papers and which countries work together, from 49,144 OpenAlex records.">
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#191919);--ink:light-dark(#191919,#efefef);--soft:light-dark(#5c5c5c,#ababab);--line:light-dark(#dcdcdc,#3a3a3a);--field:light-dark(#f3f3f3,#262626);--land:light-dark(#ececec,#2a2a2a);--h:light-dark(#257de0,#338ced);--l:light-dark(#f47230,#e76624);--c:light-dark(#00b894,#00a888);--m:light-dark(#f2a600,#d28e05);--u:light-dark(#b5b5b5,#6b6b6b);--x:light-dark(#8a8a8a,#7d7d7d)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+main,footer{max-width:1440px;margin:auto;padding:24px max(16px,2.5vw)}
+h1{font-size:clamp(26px,3vw,36px);line-height:1.15;margin:0;text-wrap:balance}h2{font-size:22px;line-height:1.25;margin:0}h3{font-size:20px;margin:0}
+p{margin:0}.soft{color:var(--soft)}.lede{margin-top:8px;color:var(--soft);max-width:75ch}
+section{margin-top:40px}section>p{margin-top:4px;max-width:75ch}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;margin:14px 0 8px}
+.bar label,.bar fieldset{font-size:14px;color:var(--soft);display:grid;gap:3px;border:0;margin:0;padding:0}.bar legend{padding:0;margin-bottom:3px}
+select,button,input[type=search]{font:inherit;color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:0 12px}
+select,button{cursor:pointer}input[type=range]{height:44px;width:150px;margin:0;accent-color:var(--h)}
+.seg{display:flex}.seg button{border-radius:0;margin-left:-1px}.seg button:first-child{border-radius:6px 0 0 6px;margin:0}.seg button:last-child{border-radius:0 6px 6px 0}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--h);outline-offset:2px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:24px}
+svg{display:block;width:100%}svg text{font:13px system-ui,-apple-system,"Segoe UI",Arial,sans-serif;fill:var(--ink)}
+#net{cursor:pointer;touch-action:manipulation}#net text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+#net .dim{opacity:.13}#net path.dim{opacity:.05}#net path{fill:none;stroke-linecap:round}
+aside{border-left:1px solid var(--line);padding-left:24px}aside .kind{color:var(--soft);margin-bottom:12px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 16px}.facts b{display:block;font-size:24px;line-height:1.2}.facts span{font-size:13px;color:var(--soft);line-height:1.3;display:block}
+.rows{display:grid;gap:7px;margin:8px 0 0;padding:0;list-style:none}.rows li{display:grid;grid-template-columns:minmax(0,1fr) auto;font-size:15px;line-height:1.3}.rows i{grid-column:1/-1;height:6px;border-radius:0 4px 4px 0;margin-top:2px}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--soft);margin-top:8px}.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;vertical-align:-1px;background:var(--k)}.key .ln::before{width:22px;height:4px;border-radius:2px;vertical-align:middle}.key .sq::before{border-radius:3px}
+#clear{margin-top:14px}#years{position:relative}#tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 12px;font-size:14px;box-shadow:0 2px 10px #0002;white-space:nowrap}
+#tip table{border-spacing:0}#tip td{padding:0 0 0 14px;text-align:right}#tip td:first-child{padding:0;text-align:left}
+.scroll{overflow:auto;max-height:560px;border:1px solid var(--line);border-radius:6px;margin-top:8px}
+.data{border-collapse:collapse;width:100%;font-size:15px}.data th,.data td{padding:7px 12px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}.data th:nth-child(-n+2),.data td:nth-child(-n+2){text-align:left}
+.data thead th{position:sticky;top:0;background:var(--bg);padding:0}.data thead button{border:0;background:none;width:100%;text-align:inherit;font-weight:600;font-size:14px;border-radius:0}
+footer{border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px 32px;font-size:15px;color:var(--soft);margin-top:16px}footer b{color:var(--ink)}a{color:inherit}
+@media(max-width:860px){.stage{grid-template-columns:minmax(0,1fr)}aside{border:0;border-top:1px solid var(--line);padding:16px 0 0}#net text{font-size:11px}}
+</style></head><body><main>
+<h1>Who writes cardiovascular AI papers, and who works together</h1>
+<p class="lede"><b>Preliminary data.</b> __TOTAL__ papers from OpenAlex, 2018–2025, found by keyword. Some are off topic, because relevance has not been checked by hand yet.</p>
+
+<section aria-labelledby="h-net"><h2 id="h-net">Collaboration between countries</h2>
+<p class="soft">Two countries are linked when authors based in both share a paper. Select a country to see all its partners, however few papers they share.</p>
+<div class="bar">
+<fieldset><legend>Layout</legend><div class="seg"><button id="v-arc" aria-pressed="true">By income</button><button id="v-map" aria-pressed="false">World map</button></div></fieldset>
+<label>Papers<select id="kind"><option value="all">Journal and conference</option><option value="0">Journal articles</option><option value="1">Conference papers</option></select></label>
+<label>Period<select id="per"><option value="all">2018–2025</option><option value="0">2018–2021</option><option value="1">2022–2025</option></select></label>
+<label>Links<select id="link"><option value="all">All links</option><option value="l">LMIC with LMIC</option><option value="x">High-income with LMIC</option><option value="h">High-income with high-income</option></select></label>
+<label>Country<select id="who"><option value="">None selected</option></select></label>
+<label><span>At least <b id="mv">20</b> joint papers</span><input id="min" type="range" min="1" max="100" value="20"></label>
+</div>
+<div class="stage"><div><svg id="net" role="img" aria-label="Collaboration network. Use the Country menu to read one country's partners as a list, or the table below for all countries."></svg>
+<div class="key"><span style="--k:var(--h)">High-income country</span><span style="--k:var(--c)">China</span><span style="--k:var(--l)">Other LMIC</span></div>
+<div class="key"><span class="ln" style="--k:var(--h)">High-income with high-income</span><span class="ln" style="--k:var(--x)">High-income with LMIC</span><span class="ln" style="--k:var(--l)">LMIC with LMIC, including China</span></div></div>
+<aside id="side" aria-live="polite"></aside></div></section>
+
+<section aria-labelledby="h-year"><h2 id="h-year">Papers per year by author team</h2>
+<p class="soft">Each paper is counted once, by the countries where its authors work.</p>
+<div id="years"><svg id="yr" role="img" aria-label="Stacked columns of papers per year by author team. The numbers are in the table that opens below."></svg><div id="tip" hidden></div></div>
+<div class="key" id="ykey"></div>
+<details style="margin-top:10px"><summary>Show the numbers</summary><div class="scroll"><table class="data" id="ytab"></table></div></details></section>
+
+<section aria-labelledby="h-all"><h2 id="h-all">All countries</h2>
+<p class="soft">A paper counts once for every country among its authors, so the columns add up to more than the number of papers.</p>
+<div class="bar"><label>Find a country<input id="find" type="search" autocomplete="off"></label></div>
+<div class="scroll"><table class="data" id="ctab"><thead></thead><tbody></tbody></table></div></section>
+</main>
+<footer>
+<p><b>Terms.</b> LMIC means a low- or middle-income country in the World Bank groups. China is one, and is shown separately because of its size. Today’s groups are applied to all years.</p>
+<p><b>Network.</b> It shows the __NODES__ countries with at least 20 international papers. Circle size shows papers, and line width shows joint papers.</p>
+<p><b>Limits.</b> Country means where authors work, not their nationality or where patients came from. __UNKNOWN__ papers have no known author country.</p>
+<p><b>Sources.</b> <a href="https://openalex.org">OpenAlex</a> (papers and affiliations), World Bank (income groups), Natural Earth (map). <a href="__REPO__">Data, code and methods</a>.</p>
+</footer>
+<script>
+{
+const D=__DATA__;
+const $=i=>document.getElementById(i),fmt=n=>n.toLocaleString('en-US'),pct=(a,b)=>b?Math.round(a/b*100)+'%':'–';
+const C=Object.fromEntries(D.countries.map(c=>[c.id,c])),all=D.countries.filter(c=>c.at).map(c=>c.id);
+const nm=c=>C[c].name,rich=c=>C[c].g==='h',col=c=>`var(--${C[c].g})`,GN={h:'High-income',c:'China (LMIC)',l:'Other LMIC'};
+const S={view:'arc',kind:'all',per:'all',link:'all',min:20,pin:'',hov:''};
+// Counts come as [journal 2018–21, journal 2022–25, conference 2018–21, conference 2022–25].
+const pick=a=>a.reduce((s,v,i)=>s+((S.kind==='all'||+S.kind===i>>1)&&(S.per==='all'||+S.per===i%2)?v:0),0);
+const kd=(a,b)=>rich(a)!==rich(b)?'x':rich(a)?'h':'l',papers=c=>pick(C[c].n);
+all.slice().sort((a,b)=>nm(a).localeCompare(nm(b))).forEach(c=>$('who').add(new Option(nm(c),c)));
+let W=0,H=0,K=1,pos={},edges=[];
+const rad=c=>Math.max(3,Math.sqrt(papers(c))*(W<600?.18:.3));
+const px=lon=>W/2+(lon-8)*K,py=lat=>H/2-(lat-13)*K;
+function layout(){
+  W=$('net').clientWidth;pos={};
+  if(S.view==='map'){H=Math.max(180,W*.4);K=Math.min(W/350,H/138);for(const c of all)pos[c]=[px(C[c].at[0]),py(C[c].at[1])];return}
+  H=Math.max(780,Math.min(W*.8,900));
+  const total=c=>C[c].n.reduce((a,b)=>a+b);
+  for(const left of[true,false]){
+    const order=[];all.filter(c=>rich(c)===left).sort((a,b)=>total(b)-total(a)).forEach((c,i)=>i%2?order.push(c):order.unshift(c));
+    const slot=order.map(c=>Math.max(14,rad(c)*1.7)),sum=slot.reduce((a,b)=>a+b),R=W/2-(W<600?100:135);let y=0;
+    order.forEach((c,i)=>{const at=8+(H-16)*(y+slot[i]/2)/sum;y+=slot[i];const d=(at-H/2)/(H*.6);pos[c]=[W/2+(left?-1:1)*R*Math.sqrt(1-d*d),at]});
+  }
+}
+function draw(){
+  layout();const f=v=>v.toFixed(1),z={x:0,h:1,l:2},map=S.view==='map';
+  edges=D.pairs.map(([a,b,n])=>({a,b,n:pick(n),k:kd(a,b)})).filter(e=>(e.n>=S.min||e.n&&S.pin&&(e.a===S.pin||e.b===S.pin))&&(S.link==='all'||e.k===S.link)).sort((p,q)=>z[p.k]-z[q.k]||p.n-q.n);
+  let s='';
+  if(map)s+='<path style="fill:var(--land)" d="'+D.land.map(r=>{let o='';for(let i=0;i<r.length;i+=2)o+=(i?'L':'M')+f(px(r[i]/10))+' '+f(py(r[i+1]/10));return o+'Z'}).join('')+'"/>';
+  s+=edges.map((e,i)=>{const[x1,y1]=pos[e.a],[x2,y2]=pos[e.b];let cx=(x1+x2)/2,cy=(y1+y2)/2;if(map)cy-=Math.hypot(x2-x1,y2-y1)*.16;else if(e.k!=='x')cx=cx*.5+W/4;
+    return`<path data-e="${i}" d="M${f(x1)} ${f(y1)}Q${f(cx)} ${f(cy)} ${f(x2)} ${f(y2)}" stroke="var(--${e.k})" stroke-width="${f(Math.max(.8,Math.sqrt(e.n)*.36))}" stroke-opacity="${e.k==='l'?.8:.28}"/>`}).join('');
+  s+=all.slice().sort((a,b)=>papers(b)-papers(a)).map(c=>`<circle data-c="${c}" cx="${f(pos[c][0])}" cy="${f(pos[c][1])}" r="${f(rad(c))}" fill="${col(c)}" stroke="var(--bg)" stroke-width="2"/>`).join('');
+  s+=all.map(c=>{const L=map||!rich(c)?1:-1;return`<text data-t="${c}" x="${f(pos[c][0]+L*(rad(c)+5))}" y="${f(pos[c][1]+4)}" text-anchor="${L<0?'end':'start'}">${c==='AE'?'UAE':nm(c)}</text>`}).join('');
+  $('net').setAttribute('viewBox',`0 0 ${W} ${H}`);$('net').style.height=H+'px';$('net').innerHTML=s;mark();
+}
+function mark(){
+  const c=S.hov||S.pin,near=new Set([c]),w={};
+  document.querySelectorAll('#net [data-e]').forEach(p=>{const e=edges[p.dataset.e],on=!c||e.a===c||e.b===c;if(c&&on){const o=e.a===c?e.b:e.a;near.add(o);w[o]=e.n}p.classList.toggle('dim',!on);p.style.strokeOpacity=c&&on?.85:''});
+  document.querySelectorAll('#net [data-c]').forEach(g=>g.classList.toggle('dim',!!c&&!near.has(g.dataset.c)));
+  const show=new Set(),box=[];
+  if(S.view==='map')for(const k of c?[c,...Object.keys(w).sort((a,b)=>w[b]-w[a])]:all.slice().sort((a,b)=>papers(b)-papers(a)).slice(0,W<600?8:30)){
+    const x=pos[k][0]+rad(k)+3,y=pos[k][1]-8,b=[x,y,x+nm(k).length*7.4+4,y+16];
+    if(b[2]<W&&!box.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1])){box.push(b);show.add(k)}
+  }
+  document.querySelectorAll('#net [data-t]').forEach(t=>{const k=t.dataset.t;t.classList.toggle('dim',!!c&&!near.has(k));t.style.fontWeight=k===c?600:'';t.style.display=S.view==='arc'||show.has(k)?'':'none'});
+  side(c);
+}
+const rows=l=>'<ul class="rows">'+l.map(([t,n,k])=>`<li><span>${t}</span><b>${fmt(n)}</b><i style="width:${Math.max(1,n/l[0][1]*100)}%;background:var(--${k})"></i></li>`).join('')+'</ul>';
+function side(c){
+  $('who').value=S.pin;
+  const links=D.pairs.map(([a,b,n])=>[a,b,pick(n),kd(a,b)]).filter(e=>e[2]&&(S.link==='all'||e[3]===S.link)&&(!c||e[0]===c||e[1]===c)).sort((a,b)=>b[2]-a[2]).slice(0,10);
+  if(!c){$('side').innerHTML='<h3>Most joint papers</h3><p class="soft">Country pairs</p>'+(links.length?rows(links.map(([a,b,n,k])=>[`${nm(a)} and ${nm(b)}`,n,k])):'');return}
+  const p=papers(c),conf=C[c].n[2]+C[c].n[3],tot=C[c].n.reduce((a,b)=>a+b);
+  $('side').innerHTML=`<h3>${nm(c)}</h3><p class="kind">${GN[C[c].g]}${C[c].g==='h'?' country':''}</p><div class="facts"><div><b>${fmt(p)}</b><span>papers in this selection</span></div><div><b>${pct(pick(C[c].i),p)}</b><span>of them with another country</span></div><div><b>${pct(conf,tot)}</b><span>conference papers, all years</span></div></div><p>Top partners, joint papers</p>${links.length?rows(links.map(([a,b,n,k])=>[nm(a===c?b:a),n,k])):'<p class="soft">No links of this type.</p>'}${S.pin?'<button id="clear">Clear selection</button>':''}`;
+  if($('clear'))$('clear').onclick=()=>{S.pin=S.hov='';draw()};
+}
+function hit(ev){
+  const g=ev.target.closest&&ev.target.closest('[data-c]');if(g)return g.dataset.c;
+  const r=$('net').getBoundingClientRect(),x=ev.clientX-r.left,y=ev.clientY-r.top;let b='',m=14;
+  for(const c of all){const d=Math.hypot(pos[c][0]-x,pos[c][1]-y)-rad(c);if(d<m){m=d;b=c}}
+  if(!b&&S.view==='arc'){const n=all.filter(c=>rich(c)===x<W/2).sort((p,q)=>Math.abs(pos[p][1]-y)-Math.abs(pos[q][1]-y))[0];if((rich(n)?pos[n][0]-x:x-pos[n][0])>0)return n}
+  return b;
+}
+$('net').addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const c=hit(e);if(c!==S.hov){S.hov=c;mark()}});
+$('net').addEventListener('pointerleave',()=>{if(S.hov){S.hov='';mark()}});
+$('net').addEventListener('click',e=>{const c=hit(e);S.pin=c===S.pin?'':c;S.hov='';draw()});
+for(const k of['kind','per','link'])$(k).onchange=e=>{S[k]=e.target.value;draw()};
+$('who').onchange=e=>{S.pin=e.target.value;draw()};
+$('min').oninput=e=>{S.min=+e.target.value;$('mv').textContent=S.min;draw()};
+for(const v of['arc','map'])$('v-'+v).onclick=()=>{S.view=v;for(const o of['arc','map'])$('v-'+o).setAttribute('aria-pressed',o===v);draw()};
+
+const T=[['High-income only','h'],['Other LMIC, may include China','l'],['China only','c'],['High-income with LMIC','m'],['Country unknown','u']];
+$('ykey').innerHTML=T.map(([t,k])=>`<span class="sq" style="--k:var(--${k})">${t}</span>`).join('');
+$('ytab').innerHTML='<thead><tr>'+['Year',...T.map(t=>t[0]),'All'].map(t=>`<th style="padding:7px 12px" scope="col">${t}</th>`).join('')+'</tr></thead><tbody>'+D.years.map(([y,...n])=>`<tr><td>${y}</td>${n.map(v=>`<td>${fmt(v)}</td>`).join('')}<td>${fmt(n.reduce((a,b)=>a+b))}</td></tr>`).join('')+'</tbody>';
+$('ytab').querySelectorAll('th:nth-child(2),td:nth-child(2)').forEach(e=>e.style.textAlign='right');
+function years(){
+  const w=$('years').clientWidth,h=300,l=52,t=22,b=26,top=14000,st=(w-l)/D.years.length,bw=Math.min(56,st*.62),y=v=>t+(h-t-b)*(1-v/top);let s='';
+  for(let v=0;v<=12000;v+=4000)s+=`<line x1="${l}" x2="${w}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${l-8}" y="${y(v)+4}" text-anchor="end" style="fill:var(--soft)">${fmt(v)}</text>`;
+  D.years.forEach(([yr,...n],i)=>{const x=l+st*i+(st-bw)/2;let a=0;n.forEach((v,j)=>{const y1=y(a),y2=y(a+v),last=j===n.length-1,hh=Math.max(0,y1-y2-(last?0:2)),r=last?Math.min(4,hh):0;s+=`<path fill="var(--${T[j][1]})" d="M${x} ${y1}V${y1-hh+r}q0 ${-r} ${r} ${-r}H${x+bw-r}q${r} 0 ${r} ${r}V${y1}Z"/>`;a+=v});
+    s+=`<text x="${x+bw/2}" y="${y(a)-6}" text-anchor="middle">${w>500||i%7===0?fmt(a):''}</text><text x="${x+bw/2}" y="${h-6}" text-anchor="middle" style="fill:var(--soft)">${w>420?yr:"’"+String(yr).slice(2)}</text><rect data-y="${i}" x="${l+st*i}" y="0" width="${st}" height="${h}" fill="transparent"/>`});
+  $('yr').setAttribute('viewBox',`0 0 ${w} ${h}`);$('yr').style.height=h+'px';$('yr').innerHTML=s;
+}
+$('yr').addEventListener('pointermove',e=>{const i=e.target.dataset.y;if(i===undefined)return;const[yr,...n]=D.years[i],tip=$('tip');tip.hidden=false;
+  tip.innerHTML=`<b>${yr}</b><table>${T.map((t,j)=>`<tr><td>${t[0]}</td><td>${fmt(n[j])}</td></tr>`).join('')}<tr><td>All</td><td>${fmt(n.reduce((a,b)=>a+b))}</td></tr></table>`;
+  const r=$('years').getBoundingClientRect(),x=e.clientX-r.left;tip.style.top='10px';tip.style.left=Math.max(0,x+16+tip.offsetWidth>r.width?x-16-tip.offsetWidth:x+16)+'px'});
+$('yr').addEventListener('pointerleave',()=>$('tip').hidden=true);
+
+const sum=a=>a.reduce((x,y)=>x+y),cols=[['Country',c=>c.name],['Group',c=>GN[c.g]],['Papers',c=>sum(c.n)],['Journal',c=>c.n[0]+c.n[1]],['Conference',c=>c.n[2]+c.n[3]],['2018–2021',c=>c.n[0]+c.n[2]],['2022–2025',c=>c.n[1]+c.n[3]],['With another country',c=>sum(c.i)]];
+let by=2,dir=-1;
+$('ctab').tHead.innerHTML='<tr>'+cols.map((c,i)=>`<th scope="col"><button data-i="${i}">${c[0]}</button></th>`).join('')+'</tr>';
+function table(){
+  const q=$('find').value.trim().toLowerCase(),v=cols[by][1];
+  $('ctab').tHead.querySelectorAll('th').forEach((h,i)=>h.setAttribute('aria-sort',i===by?dir<0?'descending':'ascending':'none'));
+  const l=D.countries.filter(c=>c.name.toLowerCase().includes(q)).sort((a,b)=>{const x=v(a),y=v(b);return dir*(typeof x==='string'?x.localeCompare(y):x-y)});
+  $('ctab').tBodies[0].innerHTML=l.length?l.map(c=>'<tr>'+cols.map(([,f])=>{const x=f(c);return`<td>${typeof x==='number'?fmt(x):x}</td>`}).join('')+'</tr>').join(''):`<tr><td colspan="${cols.length}">No country with this name has a paper in the data.</td></tr>`;
+}
+$('ctab').tHead.onclick=e=>{const i=e.target.dataset.i;if(i===undefined)return;dir=+i===by?-dir:i<2?1:-1;by=+i;table()};
+$('find').oninput=table;table();
+let last=0;new ResizeObserver(()=>{const w=$('years').clientWidth;if(w&&w!==last){last=w;draw();years()}}).observe($('years'));
+}
+</script></body></html>

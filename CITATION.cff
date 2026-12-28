@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite it as below.
+type: dataset
+title: Cardiovascular AI papers by country, 2018–2025
+authors:
+  - family-names: Timklaypachara
+    given-names: Watcharapong
+    affiliation: Faculty of Medicine Ramathibodi Hospital, Mahidol University, Thailand
+version: 0.1.0
+license: CC-BY-4.0
+repository-code: https://github.com/watchtim/cardiovascular-ai-papers
+keywords:
+  - cardiovascular medicine
+  - artificial intelligence
+  - bibliometrics
+  - research collaboration
+  - global health

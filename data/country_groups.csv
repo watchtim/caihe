@@ -1,0 +1,228 @@
+country,name,income_group,group
+AD,Andorra,HIC,high_income
+AE,United Arab Emirates,HIC,high_income
+AF,Afghanistan,LIC,other_lmic
+AG,Antigua and Barbuda,HIC,high_income
+AL,Albania,UMC,other_lmic
+AM,Armenia,UMC,other_lmic
+AO,Angola,LMC,other_lmic
+AR,Argentina,UMC,other_lmic
+AS,American Samoa,HIC,high_income
+AT,Austria,HIC,high_income
+AU,Australia,HIC,high_income
+AW,Aruba,HIC,high_income
+AX,Åland Islands,HIC,high_income
+AZ,Azerbaijan,UMC,other_lmic
+BA,Bosnia and Herzegovina,UMC,other_lmic
+BB,Barbados,HIC,high_income
+BD,Bangladesh,LMC,other_lmic
+BE,Belgium,HIC,high_income
+BF,Burkina Faso,LIC,other_lmic
+BG,Bulgaria,HIC,high_income
+BH,Bahrain,HIC,high_income
+BI,Burundi,LIC,other_lmic
+BJ,Benin,LMC,other_lmic
+BM,Bermuda,HIC,high_income
+BN,Brunei,HIC,high_income
+BO,Bolivia,LMC,other_lmic
+BR,Brazil,UMC,other_lmic
+BS,Bahamas,HIC,high_income
+BT,Bhutan,LMC,other_lmic
+BW,Botswana,UMC,other_lmic
+BY,Belarus,UMC,other_lmic
+BZ,Belize,UMC,other_lmic
+CA,Canada,HIC,high_income
+CD,DR Congo,LIC,other_lmic
+CF,Central African Republic,LIC,other_lmic
+CG,Congo,LMC,other_lmic
+CH,Switzerland,HIC,high_income
+CI,Côte d'Ivoire,LMC,other_lmic
+CL,Chile,HIC,high_income
+CM,Cameroon,LMC,other_lmic
+CN,China,UMC,china
+CO,Colombia,UMC,other_lmic
+CR,Costa Rica,HIC,high_income
+CU,Cuba,UMC,other_lmic
+CV,Cabo Verde,UMC,other_lmic
+CW,Curaçao,HIC,high_income
+CY,Cyprus,HIC,high_income
+CZ,Czechia,HIC,high_income
+DE,Germany,HIC,high_income
+DJ,Djibouti,LMC,other_lmic
+DK,Denmark,HIC,high_income
+DM,Dominica,UMC,other_lmic
+DO,Dominican Republic,UMC,other_lmic
+DZ,Algeria,UMC,other_lmic
+EC,Ecuador,UMC,other_lmic
+EE,Estonia,HIC,high_income
+EG,Egypt,LMC,other_lmic
+ER,Eritrea,LIC,other_lmic
+ES,Spain,HIC,high_income
+ET,Ethiopia,LIC,other_lmic
+FI,Finland,HIC,high_income
+FJ,Fiji,UMC,other_lmic
+FM,Micronesia,UMC,other_lmic
+FO,Faroe Islands,HIC,high_income
+FR,France,HIC,high_income
+GA,Gabon,UMC,other_lmic
+GB,United Kingdom,HIC,high_income
+GD,Grenada,UMC,other_lmic
+GE,Georgia,UMC,other_lmic
+GF,French Guiana,HIC,high_income
+GG,Guernsey,HIC,high_income
+GH,Ghana,LMC,other_lmic
+GI,Gibraltar,HIC,high_income
+GL,Greenland,HIC,high_income
+GM,Gambia,LIC,other_lmic
+GN,Guinea,LMC,other_lmic
+GP,Guadeloupe,HIC,high_income
+GQ,Equatorial Guinea,UMC,other_lmic
+GR,Greece,HIC,high_income
+GT,Guatemala,UMC,other_lmic
+GU,Guam,HIC,high_income
+GW,Guinea-Bissau,LIC,other_lmic
+GY,Guyana,HIC,high_income
+HK,Hong Kong,HIC,high_income
+HN,Honduras,LMC,other_lmic
+HR,Croatia,HIC,high_income
+HT,Haiti,LMC,other_lmic
+HU,Hungary,HIC,high_income
+ID,Indonesia,UMC,other_lmic
+IE,Ireland,HIC,high_income
+IL,Israel,HIC,high_income
+IM,Isle of Man,HIC,high_income
+IN,India,LMC,other_lmic
+IQ,Iraq,UMC,other_lmic
+IR,Iran,UMC,other_lmic
+IS,Iceland,HIC,high_income
+IT,Italy,HIC,high_income
+JE,Jersey,HIC,high_income
+JG,Channel Islands,HIC,high_income
+JM,Jamaica,UMC,other_lmic
+JO,Jordan,UMC,other_lmic
+JP,Japan,HIC,high_income
+KE,Kenya,LMC,other_lmic
+KG,Kyrgyzstan,LMC,other_lmic
+KH,Cambodia,LMC,other_lmic
+KI,Kiribati,LMC,other_lmic
+KM,Comoros,LMC,other_lmic
+KN,Saint Kitts and Nevis,HIC,high_income
+KP,North Korea,LIC,other_lmic
+KR,South Korea,HIC,high_income
+KW,Kuwait,HIC,high_income
+KY,Cayman Islands,HIC,high_income
+KZ,Kazakhstan,UMC,other_lmic
+LA,Laos,LMC,other_lmic
+LB,Lebanon,LMC,other_lmic
+LC,Saint Lucia,UMC,other_lmic
+LI,Liechtenstein,HIC,high_income
+LK,Sri Lanka,UMC,other_lmic
+LR,Liberia,LIC,other_lmic
+LS,Lesotho,LMC,other_lmic
+LT,Lithuania,HIC,high_income
+LU,Luxembourg,HIC,high_income
+LV,Latvia,HIC,high_income
+LY,Libya,UMC,other_lmic
+MA,Morocco,LMC,other_lmic
+MC,Monaco,HIC,high_income
+MD,Moldova,UMC,other_lmic
+ME,Montenegro,UMC,other_lmic
+MF,Saint Martin (French part),HIC,high_income
+MG,Madagascar,LIC,other_lmic
+MH,Marshall Islands,UMC,other_lmic
+MK,North Macedonia,UMC,other_lmic
+ML,Mali,LIC,other_lmic
+MM,Myanmar,LMC,other_lmic
+MN,Mongolia,UMC,other_lmic
+MO,Macao,HIC,high_income
+MP,Northern Mariana Islands,HIC,high_income
+MQ,Martinique,HIC,high_income
+MR,Mauritania,LMC,other_lmic
+MT,Malta,HIC,high_income
+MU,Mauritius,UMC,other_lmic
+MV,Maldives,UMC,other_lmic
+MW,Malawi,LIC,other_lmic
+MX,Mexico,UMC,other_lmic
+MY,Malaysia,UMC,other_lmic
+MZ,Mozambique,LIC,other_lmic
+NA,Namibia,LMC,other_lmic
+NC,New Caledonia,HIC,high_income
+NE,Niger,LIC,other_lmic
+NG,Nigeria,LMC,other_lmic
+NI,Nicaragua,LMC,other_lmic
+NL,Netherlands,HIC,high_income
+NO,Norway,HIC,high_income
+NP,Nepal,LMC,other_lmic
+NR,Nauru,HIC,high_income
+NZ,New Zealand,HIC,high_income
+OM,Oman,HIC,high_income
+PA,Panama,HIC,high_income
+PE,Peru,UMC,other_lmic
+PF,French Polynesia,HIC,high_income
+PG,Papua New Guinea,LMC,other_lmic
+PH,Philippines,UMC,other_lmic
+PK,Pakistan,LMC,other_lmic
+PL,Poland,HIC,high_income
+PR,Puerto Rico,HIC,high_income
+PS,Palestine,LMC,other_lmic
+PT,Portugal,HIC,high_income
+PW,Palau,HIC,high_income
+PY,Paraguay,UMC,other_lmic
+QA,Qatar,HIC,high_income
+RE,Réunion,HIC,high_income
+RO,Romania,HIC,high_income
+RS,Serbia,UMC,other_lmic
+RU,Russia,HIC,high_income
+RW,Rwanda,LIC,other_lmic
+SA,Saudi Arabia,HIC,high_income
+SB,Solomon Islands,LMC,other_lmic
+SC,Seychelles,HIC,high_income
+SD,Sudan,LIC,other_lmic
+SE,Sweden,HIC,high_income
+SG,Singapore,HIC,high_income
+SI,Slovenia,HIC,high_income
+SJ,Svalbard and Jan Mayen,HIC,high_income
+SK,Slovakia,HIC,high_income
+SL,Sierra Leone,LIC,other_lmic
+SM,San Marino,HIC,high_income
+SN,Senegal,LMC,other_lmic
+SO,Somalia,LIC,other_lmic
+SR,Suriname,UMC,other_lmic
+SS,South Sudan,LIC,other_lmic
+ST,Sao Tome and Principe,LMC,other_lmic
+SV,El Salvador,UMC,other_lmic
+SX,Sint Maarten,HIC,high_income
+SY,Syria,LIC,other_lmic
+SZ,Eswatini,LMC,other_lmic
+TC,Turks and Caicos Islands,HIC,high_income
+TD,Chad,LIC,other_lmic
+TG,Togo,LMC,other_lmic
+TH,Thailand,UMC,other_lmic
+TJ,Tajikistan,LMC,other_lmic
+TL,Timor-Leste,LMC,other_lmic
+TM,Turkmenistan,UMC,other_lmic
+TN,Tunisia,LMC,other_lmic
+TO,Tonga,UMC,other_lmic
+TR,Türkiye,UMC,other_lmic
+TT,Trinidad and Tobago,HIC,high_income
+TV,Tuvalu,UMC,other_lmic
+TW,Taiwan,HIC,high_income
+TZ,Tanzania,LMC,other_lmic
+UA,Ukraine,UMC,other_lmic
+UG,Uganda,LIC,other_lmic
+US,United States,HIC,high_income
+UY,Uruguay,HIC,high_income
+UZ,Uzbekistan,LMC,other_lmic
+VA,Holy See (Vatican City State),HIC,high_income
+VC,Saint Vincent and the Grenadines,UMC,other_lmic
+VE,Venezuela,LMC,other_lmic
+VG,British Virgin Islands,HIC,high_income
+VI,US Virgin Islands,HIC,high_income
+VN,Vietnam,UMC,other_lmic
+VU,Vanuatu,LMC,other_lmic
+WS,Samoa,UMC,other_lmic
+XK,Kosovo,UMC,other_lmic
+YE,Yemen,LIC,other_lmic
+ZA,South Africa,UMC,other_lmic
+ZM,Zambia,LMC,other_lmic
+ZW,Zimbabwe,LMC,other_lmic

@@ -1,0 +1,6 @@
+raw/
+.env
+__pycache__/
+*.xlsx
+~$*
+.DS_Store
