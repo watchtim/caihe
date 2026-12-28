@@ -1,4 +1,4 @@
-"""Build docs/index.html, the interactive page, from the data files. It is one file and loads nothing from other sites.
+"""Build index.html, the interactive page, from the data files. It is one file and loads nothing from other sites.
 
 Usage: python scripts/03_build_page.py
 """
@@ -7,7 +7,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
-REPO = 'https://github.com/watchtim/cardiovascular-ai-papers'
+REPO = 'https://github.com/watchtim/caihe'
 MIN_INTERNATIONAL = 20
 CELLS = [('article', 0), ('article', 1), ('conference-paper', 0), ('conference-paper', 1)]  # order used by the page
 LETTER = {'high_income': 'h', 'china': 'c', 'other_lmic': 'l'}
@@ -44,9 +44,8 @@ def main():
     for key, value in dict(DATA=data.replace('</', '<\\/'), TOTAL=f'{len(papers):,}', NODES=str(len(shown)), REPO=REPO,
                            UNKNOWN=f"{(papers.team == 'unknown').sum():,}").items():
         page = page.replace(f'__{key}__', value)
-    (ROOT / 'docs').mkdir(exist_ok=True)
-    (ROOT / 'docs/index.html').write_text(page, encoding='utf-8')
-    print(f'docs/index.html: {len(page) / 1e6:.1f} MB, {len(shown)} countries, {len(P):,} links')
+    (ROOT / 'index.html').write_text(page, encoding='utf-8')
+    print(f'index.html: {len(page) / 1e6:.1f} MB, {len(shown)} countries, {len(P):,} links')
 
 
 if __name__ == '__main__':

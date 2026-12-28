@@ -2,9 +2,11 @@
 
 An open list of **49,144 papers** on artificial intelligence in cardiovascular medicine, with the countries where their authors work, and an interactive page showing which countries work together.
 
-**[Open the interactive page](https://watchtim.github.io/cardiovascular-ai-papers/)**
+## [▶ Open the interactive map](https://watchtim.github.io/caihe/)
 
-[![World map of country collaboration in cardiovascular AI papers](docs/preview.png)](https://watchtim.github.io/cardiovascular-ai-papers/)
+Pick a country to see its partners, switch between the network and the world map, and filter by paper type and period. The picture below is a still image that opens the same page.
+
+[![World map of country collaboration in cardiovascular AI papers](docs/preview.png)](https://watchtim.github.io/caihe/)
 
 > **Preliminary.** Papers were found by keyword and have not been checked by hand, so some are off topic. A hand check of a sample is planned, and a later version will report the result.
 
@@ -55,7 +57,7 @@ There are 33,864 journal articles and 15,280 conference papers.
 pip install -r requirements.txt
 python scripts/01_search.py       # repeats the search for the added papers and compares it with papers.csv
 python scripts/02_build_data.py   # downloads the records and builds the data files
-python scripts/03_build_page.py   # builds docs/index.html
+python scripts/03_build_page.py   # builds index.html
 python scripts/check_data.py      # checks that the files agree with each other
 ```
 

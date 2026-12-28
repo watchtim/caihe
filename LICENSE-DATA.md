@@ -1,6 +1,6 @@
 # Data licence
 
-The files in `data/` and the interactive page in `docs/` are © 2026 Watcharapong Timklaypachara and shared under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may reuse and adapt them, also commercially, if you give credit and say what you changed.
+The files in `data/` and the interactive page (`index.html`) are © 2026 Watcharapong Timklaypachara and shared under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may reuse and adapt them, also commercially, if you give credit and say what you changed.
 
 This covers the selection and the tables made for this project. It does not limit the underlying sources:
 
